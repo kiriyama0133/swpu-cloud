@@ -1,0 +1,40 @@
+.topbar-menu {
+    transition: transform 0.3s ease-in-out !important;
+    cursor: pointer;
+}
+
+.topbar-menu.rotated {
+    transform: rotate(90deg) !important;
+}
+
+.menu-buttons-container {
+    display: flex;
+    flex-direction: row;
+    transition: clip-path 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    position: relative;
+}
+
+.menu-buttons-container.collapsed {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0;
+}
+
+.menu-buttons-container.expanded {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+}
+
+/* 靠右 */
+.menu-bar {
+    position: fixed;
+    right: 20;
+    top: 0;
+}
+
+.menu-bar.collapsed {
+    width: 55px;
+}
+
+.menu-bar.expanded {
+    width: auto;
+}

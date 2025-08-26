@@ -5,6 +5,18 @@
   --foreground: #171717;
 }
 
+/* 动画效果 */
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -23,4 +35,42 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 设置滚动条样式 */
+::-webkit-scrollbar{
+  width: 5px;
+  background-color:#F5F5F5;
+}
+
+::-webkit-scrollbar-track{
+  -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+  border-radius: 10px;
+  background-color: #f5f5f5;
+}
+
+::-webkit-scrollbar-thumb{
+  border-radius: 10px;
+  -webkit-box-shadow: inset 0 0 6px rgba(255, 120, 120, 0.979);
+}
+
+/* 鼠标指针 */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* 自定义鼠标指针 */
+body {
+  cursor: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIgMkwxNCA4TDggMTRMMiAyWiIgZmlsbD0iI2ZmYjZjMSIgc3Ryb2tlPSIjZmZkNzAwIiBzdHJva2Utd2lkdGg9IjEiLz4KPC9zdmc+') 2 2, auto !important;
+}
+
+/* 可点击元素的指针 */
+button, a, input[type="submit"], input[type="button"], .clickable, [role="button"] {
+  cursor: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIgMkwxNCA4TDggMTRMMiAyWiIgZmlsbD0iI2ZmNjk5NCIgc3Ryb2tlPSIjZmZkNzAwIiBzdHJva2Utd2lkdGg9IjEiLz4KPC9zdmc+') 2 2, pointer !important;
+}
+
+/* 文本输入光标 */
+input[type="text"], input[type="email"], input[type="password"], input[type="search"], 
+input[type="url"], input[type="tel"], input[type="number"], textarea, [contenteditable="true"] {
+  cursor: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAxMiAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjIiIGhlaWdodD0iMjAiIGZpbGw9IiNmZjY5OTQiIHN0cm9rZT0iI2ZmZDcwMCIgc3Ryb2tlLXdpZHRoPSIwLjUiLz4KPC9zdmc+') 1 0, text !important;
 }
